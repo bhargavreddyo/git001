@@ -17,4 +17,5 @@ def display_movies(movies):
         print("Title:", movie["title"])
         print("Genre:", movie["genre"])
         print("Year:", movie["year"])
-        
+        print("Watched:", movie["watched"])
+        print("Rating:", movie["rating"])
